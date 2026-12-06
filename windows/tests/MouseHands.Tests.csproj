@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\GestureState.cs;..\MouseHook.cs;..\ShortcutKeyboard.cs;..\ShortcutSettings.cs;..\SwipeDistance.cs;..\SyntheticTouchpad.cs;..\Actions.cs;..\AppSettings.cs;..\app\DesktopIntegration.cs" />
+  </ItemGroup>
+</Project>
