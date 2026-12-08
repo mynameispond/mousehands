@@ -1,3 +1,11 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+._*
+.AppleDouble/
+.LSOverride
+
 /dist/
 **/bin/
 **/obj/
